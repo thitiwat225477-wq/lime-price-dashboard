@@ -5,13 +5,13 @@ import streamlit as st
 
 st.set_page_config(page_title="แดชบอร์ดราคามะนาว", page_icon="🍋", layout="wide")
 
-GREEN, TEAL, LIGHT = "#1F5C52", "#40917F", "#BFE0D6"
+GREEN, TEAL, LIGHT = "#1B8F72", "#40917F", "#8DBFB0"
 MONTHS_TH = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.", "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค."]
 
 st.markdown(
     f"""<style>
-    h1, h2, h3 {{ color: {GREEN}; }}
-    [data-testid="stMetric"] {{ background: #F1F8F5; border-left: 6px solid {GREEN};
+    h1, h2, h3 {{ color: {TEAL}; }}
+    [data-testid="stMetric"] {{ background: rgba(64,145,127,0.15); border-left: 6px solid {GREEN};
         padding: 12px 16px; border-radius: 8px; }}
     </style>""",
     unsafe_allow_html=True,
